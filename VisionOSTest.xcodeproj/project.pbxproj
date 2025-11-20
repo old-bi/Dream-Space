@@ -1,0 +1,1091 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF06E1A42C492F5100864D70 /* Cooperate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF06E1A32C492F5100864D70 /* Cooperate.swift */; };
+		BF06E1A62C4934BB00864D70 /* CooperateChoiceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF06E1A52C4934BB00864D70 /* CooperateChoiceView.swift */; };
+		BF06E1A82C493A2400864D70 /* CooperateImmersiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF06E1A72C493A2400864D70 /* CooperateImmersiveView.swift */; };
+		BF06E1AA2C493DF300864D70 /* CooperateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF06E1A92C493DF300864D70 /* CooperateViewModel.swift */; };
+		BF0B76412C2D1D7400E1F3FE /* StepImmersiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF0B76402C2D1D7400E1F3FE /* StepImmersiveView.swift */; };
+		BF2224382CC0B06E0063F304 /* BackdropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2224372CC0B06E0063F304 /* BackdropView.swift */; };
+		BF23DD5D2CBE96CA00C792A2 /* qghyp.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF23DD5C2CBE96CA00C792A2 /* qghyp.usdz */; };
+		BF23DD5F2CBEA17D00C792A2 /* dkhzc.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF23DD5E2CBEA17D00C792A2 /* dkhzc.usdz */; };
+		BF23DD612CBEA1A000C792A2 /* qghzc.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF23DD602CBEA1A000C792A2 /* qghzc.usdz */; };
+		BF271AD22CB65F9400FD6B1C /* LeadingWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271AD12CB65F9400FD6B1C /* LeadingWindowView.swift */; };
+		BF271AD42CB65FAF00FD6B1C /* TrailingWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271AD32CB65FAF00FD6B1C /* TrailingWindowView.swift */; };
+		BF271AD62CB65FC200FD6B1C /* BottomWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271AD52CB65FC200FD6B1C /* BottomWindowView.swift */; };
+		BF271AD82CB65FD600FD6B1C /* ErrorMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271AD72CB65FD600FD6B1C /* ErrorMessageView.swift */; };
+		BF271ADA2CB65FE900FD6B1C /* ButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271AD92CB65FE900FD6B1C /* ButtonView.swift */; };
+		BF271ADC2CB65FFC00FD6B1C /* OperationMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271ADB2CB65FFC00FD6B1C /* OperationMessageView.swift */; };
+		BF271ADE2CB6601100FD6B1C /* ImageRemindView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF271ADD2CB6601100FD6B1C /* ImageRemindView.swift */; };
+		BF2C7A152CE1ABBA0003A076 /* drag2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF2C7A142CE1ABBA0003A076 /* drag2.usdz */; };
+		BF2D0B7A2C428665005FEB62 /* Step.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2D0B792C428665005FEB62 /* Step.swift */; };
+		BF2D0B7C2C42886F005FEB62 /* StepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2D0B7B2C42886F005FEB62 /* StepView.swift */; };
+		BF2D0B822C42BB43005FEB62 /* StepViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2D0B812C42BB43005FEB62 /* StepViewModel.swift */; };
+		BF3623962C91D96400879CCE /* convertStringToNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3623952C91D96400879CCE /* convertStringToNumber.swift */; };
+		BF47B1852CBE1E4400139B58 /* daiju.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BF47B1842CBE1E4400139B58 /* daiju.mp4 */; };
+		BF47B1872CBE1E5900139B58 /* pusha.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BF47B1862CBE1E5900139B58 /* pusha.mp4 */; };
+		BF509A102C92A81000FF8AED /* DescriptionDaiju.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF509A0F2C92A81000FF8AED /* DescriptionDaiju.usdz */; };
+		BF509A122C92B65700FF8AED /* DescriptionPusha.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF509A112C92B65700FF8AED /* DescriptionPusha.usdz */; };
+		BF509A142C92B95800FF8AED /* DescriptionTaiju.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF509A132C92B95800FF8AED /* DescriptionTaiju.usdz */; };
+		BF509A162C92BAF600FF8AED /* DescriptionKuandai.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF509A152C92BAF600FF8AED /* DescriptionKuandai.usdz */; };
+		BF509A182C92BBBF00FF8AED /* DescriptionXichuang.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF509A172C92BBBE00FF8AED /* DescriptionXichuang.usdz */; };
+		BF52153F2C45111D00F56D9E /* daijuBase3.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF52153E2C45111D00F56D9E /* daijuBase3.usdz */; };
+		BF5215412C45124200F56D9E /* daijuBase1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF5215402C45124200F56D9E /* daijuBase1.usdz */; };
+		BF5215432C4512B100F56D9E /* daijuBase2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF5215422C4512B100F56D9E /* daijuBase2.usdz */; };
+		BF56B9F12C4B94F5007D09E2 /* yicuo1saw.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56B9F02C4B94F5007D09E2 /* yicuo1saw.usdz */; };
+		BF56B9F52C4B9B23007D09E2 /* yicuo1wheel.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56B9F42C4B9B23007D09E2 /* yicuo1wheel.usdz */; };
+		BF56B9F72C4B9BBC007D09E2 /* yicuo3y.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56B9F62C4B9BBC007D09E2 /* yicuo3y.usdz */; };
+		BF56B9F92C4C98C8007D09E2 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF56B9F82C4C98C8007D09E2 /* Entry.swift */; };
+		BF56B9FB2C4C9900007D09E2 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF56B9FA2C4C9900007D09E2 /* EntryDetailView.swift */; };
+		BF56B9FD2C4C994A007D09E2 /* IntroduceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF56B9FC2C4C994A007D09E2 /* IntroduceView.swift */; };
+		BF56BA032C4C9A1B007D09E2 /* daiju.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56B9FE2C4C9A11007D09E2 /* daiju.usdz */; };
+		BF56BA042C4C9A1B007D09E2 /* pusha.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56B9FF2C4C9A13007D09E2 /* pusha.usdz */; };
+		BF56BA052C4C9A1B007D09E2 /* taiju.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56BA002C4C9A16007D09E2 /* taiju.usdz */; };
+		BF56BA062C4C9A1B007D09E2 /* xichuang.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56BA012C4C9A18007D09E2 /* xichuang.usdz */; };
+		BF56BA072C4C9A1B007D09E2 /* kuandai.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF56BA022C4C9A1B007D09E2 /* kuandai.usdz */; };
+		BF5FAB632C87353D00B9820B /* BriefIntroductionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF5FAB622C87353D00B9820B /* BriefIntroductionView.swift */; };
+		BF6259F82C49F99F00D404B7 /* yicuo1protection.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259F42C49F99D00D404B7 /* yicuo1protection.usdz */; };
+		BF6259F92C49F99F00D404B7 /* yicuo1guide.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259F52C49F99F00D404B7 /* yicuo1guide.usdz */; };
+		BF6259FB2C49F9E000D404B7 /* yicuo1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259FA2C49F9E000D404B7 /* yicuo1.usdz */; };
+		BF625A012C49FC1B00D404B7 /* yicuo2mukuai.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259FC2C49FC1600D404B7 /* yicuo2mukuai.usdz */; };
+		BF625A022C49FC1B00D404B7 /* yicuo2jiaota.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259FD2C49FC1700D404B7 /* yicuo2jiaota.usdz */; };
+		BF625A032C49FC1B00D404B7 /* yicuo2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259FE2C49FC1800D404B7 /* yicuo2.usdz */; };
+		BF625A042C49FC1B00D404B7 /* yicuo2protect.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF6259FF2C49FC1900D404B7 /* yicuo2protect.usdz */; };
+		BF625A052C49FC1B00D404B7 /* yicuo2wheel.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF625A002C49FC1B00D404B7 /* yicuo2wheel.usdz */; };
+		BF625A072C4A4FA300D404B7 /* CoooperateStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF625A062C4A4FA300D404B7 /* CoooperateStepView.swift */; };
+		BF625A0D2C4A700000D404B7 /* yicuo3x.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF625A082C4A6FFA00D404B7 /* yicuo3x.usdz */; };
+		BF625A0E2C4A700000D404B7 /* yicuo3.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF625A092C4A6FFC00D404B7 /* yicuo3.usdz */; };
+		BF625A102C4A700000D404B7 /* yicuo3mukuai.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF625A0B2C4A6FFF00D404B7 /* yicuo3mukuai.usdz */; };
+		BF625A112C4A700000D404B7 /* yicuo3z.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF625A0C2C4A700000D404B7 /* yicuo3z.usdz */; };
+		BF67F34E2CBE8F190012B0EB /* btnBg.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF67F34D2CBE8F190012B0EB /* btnBg.usdz */; };
+		BF67F3542CBE95020012B0EB /* mbdmh.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF67F3532CBE95020012B0EB /* mbdmh.usdz */; };
+		BF67F3562CBE95600012B0EB /* qghht.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF67F3552CBE95600012B0EB /* qghht.usdz */; };
+		BF67F3582CBE95B20012B0EB /* qghkb.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF67F3572CBE95B20012B0EB /* qghkb.usdz */; };
+		BF67F35A2CBE95FF0012B0EB /* qghqt.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF67F3592CBE95FF0012B0EB /* qghqt.usdz */; };
+		BF7B712B2CBF5F11009E88E4 /* previousBtnMain.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF7B712A2CBF5F11009E88E4 /* previousBtnMain.usdz */; };
+		BF7B712D2CBF5FBA009E88E4 /* nextBtnMain.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF7B712C2CBF5FBA009E88E4 /* nextBtnMain.usdz */; };
+		BF7B712F2CBF68D0009E88E4 /* resetBtnMain.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF7B712E2CBF68D0009E88E4 /* resetBtnMain.usdz */; };
+		BF7B71312CBF6F83009E88E4 /* btnBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF7B71302CBF6F83009E88E4 /* btnBackgroundView.swift */; };
+		BF920D5F2C2A67FE0049861A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF920D5E2C2A67FE0049861A /* HomeView.swift */; };
+		BF920D612C2AD5430049861A /* data.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF920D602C2AD5430049861A /* data.swift */; };
+		BF920D672C2AE1010049861A /* CooperateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF920D662C2AE1010049861A /* CooperateView.swift */; };
+		BF97BFB32C47B4F200EA9357 /* 切割立方体木材.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA02C47B4DE00EA9357 /* 切割立方体木材.usdz */; };
+		BF97BFB42C47B4F200EA9357 /* 打磨立方体木块.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA12C47B4DF00EA9357 /* 打磨立方体木块.usdz */; };
+		BF97BFB72C47B4F200EA9357 /* bandsaw2kb.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA42C47B4E200EA9357 /* bandsaw2kb.usdz */; };
+		BF97BFB82C47B4F200EA9357 /* bandsaw2ht.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA52C47B4E300EA9357 /* bandsaw2ht.usdz */; };
+		BF97BFBA2C47B4F200EA9357 /* bandsaw2yp.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA72C47B4E500EA9357 /* bandsaw2yp.usdz */; };
+		BF97BFBB2C47B4F200EA9357 /* bandsaw1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA82C47B4E600EA9357 /* bandsaw1.usdz */; };
+		BF97BFBC2C47B4F200EA9357 /* cmc1kb.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFA92C47B4E700EA9357 /* cmc1kb.usdz */; };
+		BF97BFBD2C47B4F200EA9357 /* cmc1zc.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFAA2C47B4E800EA9357 /* cmc1zc.usdz */; };
+		BF97BFBF2C47B4F200EA9357 /* cmc1yp.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFAC2C47B4EB00EA9357 /* cmc1yp.usdz */; };
+		BF97BFC12C47B4F200EA9357 /* widebeltsander.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFAE2C47B4ED00EA9357 /* widebeltsander.usdz */; };
+		BF97BFC22C47B4F200EA9357 /* bandsaw2zc.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFAF2C47B4EE00EA9357 /* bandsaw2zc.usdz */; };
+		BF97BFC32C47B4F200EA9357 /* cmc1ht.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFB02C47B4F000EA9357 /* cmc1ht.usdz */; };
+		BF97BFC42C47B4F200EA9357 /* bandsaw2qt.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFB12C47B4F100EA9357 /* bandsaw2qt.usdz */; };
+		BF97BFC52C47B4F200EA9357 /* cmc1qt.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFB22C47B4F200EA9357 /* cmc1qt.usdz */; };
+		BF97BFDD2C47B54800EA9357 /* ymqgh.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFCA2C47B53900EA9357 /* ymqgh.usdz */; };
+		BF97BFDE2C47B54800EA9357 /* dkhkb.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFCB2C47B53A00EA9357 /* dkhkb.usdz */; };
+		BF97BFDF2C47B54800EA9357 /* dkhht.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFCC2C47B53B00EA9357 /* dkhht.usdz */; };
+		BF97BFE12C47B54800EA9357 /* dkhqt.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFCE2C47B53E00EA9357 /* dkhqt.usdz */; };
+		BF97BFE32C47B54800EA9357 /* 打磨木块的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD02C47B54000EA9357 /* 打磨木块的模型.usdz */; };
+		BF97BFE42C47B54800EA9357 /* 切割木材的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD12C47B54100EA9357 /* 切割木材的模型.usdz */; };
+		BF97BFE62C47B54800EA9357 /* 打磨椅子圆板的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD32C47B54300EA9357 /* 打磨椅子圆板的模型.usdz */; };
+		BF97BFE72C47B54800EA9357 /* 打磨椅子支撑的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD42C47B54400EA9357 /* 打磨椅子支撑的模型.usdz */; };
+		BF97BFE82C47B54800EA9357 /* dkhyp.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD52C47B54500EA9357 /* dkhyp.usdz */; };
+		BF97BFE92C47B54800EA9357 /* 打磨椅子后腿的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD62C47B54600EA9357 /* 打磨椅子后腿的模型.usdz */; };
+		BF97BFEA2C47B54800EA9357 /* 打磨椅子靠背的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD72C47B54700EA9357 /* 打磨椅子靠背的模型.usdz */; };
+		BF97BFEB2C47B54800EA9357 /* 打磨椅子前腿的模型.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFD82C47B54800EA9357 /* 打磨椅子前腿的模型.usdz */; };
+		BF97BFF12C47BBCF00EA9357 /* kuandai.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFF02C47BBCF00EA9357 /* kuandai.mp4 */; };
+		BF97BFF52C47BC1100EA9357 /* xichuang.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFF42C47BC1100EA9357 /* xichuang.mp4 */; };
+		BF97BFF72C47BC3600EA9357 /* taiju.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFF62C47BC3600EA9357 /* taiju.mp4 */; };
+		BF97BFFB2C47C1CB00EA9357 /* yzhc.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BF97BFFA2C47C1CB00EA9357 /* yzhc.usdz */; };
+		BFA196632CD07D5400636E36 /* finalObj.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFA196622CD07D5400636E36 /* finalObj.usdz */; };
+		BFB47FC12C6B4122002AFF4C /* InteractiveViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB47FC02C6B4122002AFF4C /* InteractiveViewModel.swift */; };
+		BFB47FC32C6B43DF002AFF4C /* InteractiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB47FC22C6B43DF002AFF4C /* InteractiveView.swift */; };
+		BFB47FC52C6B48AC002AFF4C /* Interactive.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB47FC42C6B48AC002AFF4C /* Interactive.swift */; };
+		BFB5253A2CC7CB4A007855A0 /* drag1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFB525392CC7CB4A007855A0 /* drag1.usdz */; };
+		BFB9AE552C4555E400E8ED42 /* pushaBase.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFB9AE542C4555E400E8ED42 /* pushaBase.usdz */; };
+		BFB9AE572C455CC400E8ED42 /* taijuBase1.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFB9AE562C455CC400E8ED42 /* taijuBase1.usdz */; };
+		BFCB811F2C4563CA00AC8E5A /* taijuBase3.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFCB811E2C4563CA00AC8E5A /* taijuBase3.usdz */; };
+		BFCB81212C45643100AC8E5A /* taijuBase2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFCB81202C45643100AC8E5A /* taijuBase2.usdz */; };
+		BFCB81232C456BC300AC8E5A /* kuandaiBase.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFCB81222C456BC300AC8E5A /* kuandaiBase.usdz */; };
+		BFCB81252C45711700AC8E5A /* xichuangBase.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFCB81242C45711700AC8E5A /* xichuangBase.usdz */; };
+		BFCB81272C4780B300AC8E5A /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFCB81262C4780B300AC8E5A /* PlayerView.swift */; };
+		BFCE70002C29523C00FFFB71 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = BFCE6FFF2C29523C00FFFB71 /* RealityKitContent */; };
+		BFCE70022C29523C00FFFB71 /* VisionOSTestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFCE70012C29523C00FFFB71 /* VisionOSTestApp.swift */; };
+		BFCE70042C29523C00FFFB71 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFCE70032C29523C00FFFB71 /* ContentView.swift */; };
+		BFCE70062C29523D00FFFB71 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BFCE70052C29523D00FFFB71 /* Assets.xcassets */; };
+		BFCE70092C29523D00FFFB71 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BFCE70082C29523D00FFFB71 /* Preview Assets.xcassets */; };
+		BFD254CC2CC8DA0F005DE61E /* drag3.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFD254CB2CC8DA0F005DE61E /* drag3.usdz */; };
+		BFD389292C68B0C3003F9638 /* DragAndColliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD389282C68B0C3003F9638 /* DragAndColliderView.swift */; };
+		BFD6FF952C42E02D002741A3 /* factory.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFD6FF942C42E02D002741A3 /* factory.usdz */; };
+		BFDCA0422C312AF5003C48D1 /* chair.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFDCA0412C312AF5003C48D1 /* chair.usdz */; };
+		BFDCA0442C312D76003C48D1 /* ChairView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDCA0432C312D76003C48D1 /* ChairView.swift */; };
+		BFE258662C4F79A20052CE09 /* RightArrowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE258652C4F79A20052CE09 /* RightArrowView.swift */; };
+		BFE258682C4F88BB0052CE09 /* DirectionArrowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE258672C4F88BB0052CE09 /* DirectionArrowView.swift */; };
+		BFE2586F2C4F98EE0052CE09 /* 打磨椅子靠背.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFE2586C2C4F98650052CE09 /* 打磨椅子靠背.usdz */; };
+		BFE258702C4F98EE0052CE09 /* 打磨椅子前腿.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFE2586A2C4F98620052CE09 /* 打磨椅子前腿.usdz */; };
+		BFE258712C4F98EE0052CE09 /* 打磨椅子后腿.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFE2586E2C4F98670052CE09 /* 打磨椅子后腿.usdz */; };
+		BFE258722C4F98EE0052CE09 /* 打磨椅子支撑.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFE2586B2C4F98640052CE09 /* 打磨椅子支撑.usdz */; };
+		BFE258732C4F98EE0052CE09 /* 打磨椅子圆板.usdz in Resources */ = {isa = PBXBuildFile; fileRef = BFE2586D2C4F98660052CE09 /* 打磨椅子圆板.usdz */; };
+		BFE258752C4FA8160052CE09 /* FirstView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE258742C4FA8150052CE09 /* FirstView.swift */; };
+		BFE95EE82C86B0F9007CD241 /* ErrorMusic.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BFE95EE72C86B0F9007CD241 /* ErrorMusic.mp3 */; };
+		BFE95EEA2C86B10E007CD241 /* CorrectMusic.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BFE95EE92C86B10E007CD241 /* CorrectMusic.mp3 */; };
+		BFE95EEF2C86C6C4007CD241 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE95EEE2C86C6C4007CD241 /* SoundManager.swift */; };
+		BFE9686B2C440742003CEA73 /* IntroduceImmersiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE9686A2C440742003CEA73 /* IntroduceImmersiveView.swift */; };
+		BFE968752C441CC5003CEA73 /* Introduce.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE968742C441CC5003CEA73 /* Introduce.swift */; };
+		BFE968772C441D52003CEA73 /* IntroduceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE968762C441D52003CEA73 /* IntroduceViewModel.swift */; };
+		BFEE5D1D2C43D1A600A9EE75 /* DisplayModelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFEE5D1C2C43D1A600A9EE75 /* DisplayModelView.swift */; };
+		BFEFF1512CB7ACEA00D1148A /* SkyBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFEFF1502CB7ACEA00D1148A /* SkyBox.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BF06E1A32C492F5100864D70 /* Cooperate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cooperate.swift; sourceTree = "<group>"; };
+		BF06E1A52C4934BB00864D70 /* CooperateChoiceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CooperateChoiceView.swift; sourceTree = "<group>"; };
+		BF06E1A72C493A2400864D70 /* CooperateImmersiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CooperateImmersiveView.swift; sourceTree = "<group>"; };
+		BF06E1A92C493DF300864D70 /* CooperateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CooperateViewModel.swift; sourceTree = "<group>"; };
+		BF0B76402C2D1D7400E1F3FE /* StepImmersiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepImmersiveView.swift; sourceTree = "<group>"; };
+		BF2224372CC0B06E0063F304 /* BackdropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackdropView.swift; sourceTree = "<group>"; };
+		BF23DD5C2CBE96CA00C792A2 /* qghyp.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = qghyp.usdz; sourceTree = "<group>"; };
+		BF23DD5E2CBEA17D00C792A2 /* dkhzc.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dkhzc.usdz; sourceTree = "<group>"; };
+		BF23DD602CBEA1A000C792A2 /* qghzc.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = qghzc.usdz; sourceTree = "<group>"; };
+		BF271AD12CB65F9400FD6B1C /* LeadingWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeadingWindowView.swift; sourceTree = "<group>"; };
+		BF271AD32CB65FAF00FD6B1C /* TrailingWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailingWindowView.swift; sourceTree = "<group>"; };
+		BF271AD52CB65FC200FD6B1C /* BottomWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomWindowView.swift; sourceTree = "<group>"; };
+		BF271AD72CB65FD600FD6B1C /* ErrorMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorMessageView.swift; sourceTree = "<group>"; };
+		BF271AD92CB65FE900FD6B1C /* ButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonView.swift; sourceTree = "<group>"; };
+		BF271ADB2CB65FFC00FD6B1C /* OperationMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperationMessageView.swift; sourceTree = "<group>"; };
+		BF271ADD2CB6601100FD6B1C /* ImageRemindView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageRemindView.swift; sourceTree = "<group>"; };
+		BF2C7A142CE1ABBA0003A076 /* drag2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = drag2.usdz; sourceTree = "<group>"; };
+		BF2D0B792C428665005FEB62 /* Step.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Step.swift; sourceTree = "<group>"; };
+		BF2D0B7B2C42886F005FEB62 /* StepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepView.swift; sourceTree = "<group>"; };
+		BF2D0B812C42BB43005FEB62 /* StepViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepViewModel.swift; sourceTree = "<group>"; };
+		BF3623952C91D96400879CCE /* convertStringToNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = convertStringToNumber.swift; sourceTree = "<group>"; };
+		BF47B1842CBE1E4400139B58 /* daiju.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = daiju.mp4; sourceTree = "<group>"; };
+		BF47B1862CBE1E5900139B58 /* pusha.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = pusha.mp4; sourceTree = "<group>"; };
+		BF509A0F2C92A81000FF8AED /* DescriptionDaiju.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = DescriptionDaiju.usdz; sourceTree = "<group>"; };
+		BF509A112C92B65700FF8AED /* DescriptionPusha.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = DescriptionPusha.usdz; sourceTree = "<group>"; };
+		BF509A132C92B95800FF8AED /* DescriptionTaiju.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = DescriptionTaiju.usdz; sourceTree = "<group>"; };
+		BF509A152C92BAF600FF8AED /* DescriptionKuandai.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = DescriptionKuandai.usdz; sourceTree = "<group>"; };
+		BF509A172C92BBBE00FF8AED /* DescriptionXichuang.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = DescriptionXichuang.usdz; sourceTree = "<group>"; };
+		BF52153E2C45111D00F56D9E /* daijuBase3.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = daijuBase3.usdz; sourceTree = "<group>"; };
+		BF5215402C45124200F56D9E /* daijuBase1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = daijuBase1.usdz; sourceTree = "<group>"; };
+		BF5215422C4512B100F56D9E /* daijuBase2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = daijuBase2.usdz; sourceTree = "<group>"; };
+		BF56B9F02C4B94F5007D09E2 /* yicuo1saw.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo1saw.usdz; sourceTree = "<group>"; };
+		BF56B9F42C4B9B23007D09E2 /* yicuo1wheel.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo1wheel.usdz; sourceTree = "<group>"; };
+		BF56B9F62C4B9BBC007D09E2 /* yicuo3y.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo3y.usdz; sourceTree = "<group>"; };
+		BF56B9F82C4C98C8007D09E2 /* Entry.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		BF56B9FA2C4C9900007D09E2 /* EntryDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		BF56B9FC2C4C994A007D09E2 /* IntroduceView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IntroduceView.swift; sourceTree = "<group>"; };
+		BF56B9FE2C4C9A11007D09E2 /* daiju.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = daiju.usdz; sourceTree = "<group>"; };
+		BF56B9FF2C4C9A13007D09E2 /* pusha.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = pusha.usdz; sourceTree = "<group>"; };
+		BF56BA002C4C9A16007D09E2 /* taiju.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = taiju.usdz; sourceTree = "<group>"; };
+		BF56BA012C4C9A18007D09E2 /* xichuang.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = xichuang.usdz; sourceTree = "<group>"; };
+		BF56BA022C4C9A1B007D09E2 /* kuandai.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = kuandai.usdz; sourceTree = "<group>"; };
+		BF5FAB622C87353D00B9820B /* BriefIntroductionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BriefIntroductionView.swift; sourceTree = "<group>"; };
+		BF6259F42C49F99D00D404B7 /* yicuo1protection.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo1protection.usdz; sourceTree = "<group>"; };
+		BF6259F52C49F99F00D404B7 /* yicuo1guide.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo1guide.usdz; sourceTree = "<group>"; };
+		BF6259FA2C49F9E000D404B7 /* yicuo1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo1.usdz; sourceTree = "<group>"; };
+		BF6259FC2C49FC1600D404B7 /* yicuo2mukuai.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo2mukuai.usdz; sourceTree = "<group>"; };
+		BF6259FD2C49FC1700D404B7 /* yicuo2jiaota.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo2jiaota.usdz; sourceTree = "<group>"; };
+		BF6259FE2C49FC1800D404B7 /* yicuo2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo2.usdz; sourceTree = "<group>"; };
+		BF6259FF2C49FC1900D404B7 /* yicuo2protect.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo2protect.usdz; sourceTree = "<group>"; };
+		BF625A002C49FC1B00D404B7 /* yicuo2wheel.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo2wheel.usdz; sourceTree = "<group>"; };
+		BF625A062C4A4FA300D404B7 /* CoooperateStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoooperateStepView.swift; sourceTree = "<group>"; };
+		BF625A082C4A6FFA00D404B7 /* yicuo3x.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo3x.usdz; sourceTree = "<group>"; };
+		BF625A092C4A6FFC00D404B7 /* yicuo3.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo3.usdz; sourceTree = "<group>"; };
+		BF625A0B2C4A6FFF00D404B7 /* yicuo3mukuai.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo3mukuai.usdz; sourceTree = "<group>"; };
+		BF625A0C2C4A700000D404B7 /* yicuo3z.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yicuo3z.usdz; sourceTree = "<group>"; };
+		BF67F34D2CBE8F190012B0EB /* btnBg.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = btnBg.usdz; sourceTree = "<group>"; };
+		BF67F3532CBE95020012B0EB /* mbdmh.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = mbdmh.usdz; sourceTree = "<group>"; };
+		BF67F3552CBE95600012B0EB /* qghht.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = qghht.usdz; sourceTree = "<group>"; };
+		BF67F3572CBE95B20012B0EB /* qghkb.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = qghkb.usdz; sourceTree = "<group>"; };
+		BF67F3592CBE95FF0012B0EB /* qghqt.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = qghqt.usdz; sourceTree = "<group>"; };
+		BF7B712A2CBF5F11009E88E4 /* previousBtnMain.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = previousBtnMain.usdz; sourceTree = "<group>"; };
+		BF7B712C2CBF5FBA009E88E4 /* nextBtnMain.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = nextBtnMain.usdz; sourceTree = "<group>"; };
+		BF7B712E2CBF68D0009E88E4 /* resetBtnMain.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = resetBtnMain.usdz; sourceTree = "<group>"; };
+		BF7B71302CBF6F83009E88E4 /* btnBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = btnBackgroundView.swift; sourceTree = "<group>"; };
+		BF920D5E2C2A67FE0049861A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BF920D602C2AD5430049861A /* data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = data.swift; sourceTree = "<group>"; };
+		BF920D662C2AE1010049861A /* CooperateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CooperateView.swift; sourceTree = "<group>"; };
+		BF97BFA02C47B4DE00EA9357 /* 切割立方体木材.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "切割立方体木材.usdz"; sourceTree = "<group>"; };
+		BF97BFA12C47B4DF00EA9357 /* 打磨立方体木块.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨立方体木块.usdz"; sourceTree = "<group>"; };
+		BF97BFA42C47B4E200EA9357 /* bandsaw2kb.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw2kb.usdz; sourceTree = "<group>"; };
+		BF97BFA52C47B4E300EA9357 /* bandsaw2ht.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw2ht.usdz; sourceTree = "<group>"; };
+		BF97BFA72C47B4E500EA9357 /* bandsaw2yp.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw2yp.usdz; sourceTree = "<group>"; };
+		BF97BFA82C47B4E600EA9357 /* bandsaw1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw1.usdz; sourceTree = "<group>"; };
+		BF97BFA92C47B4E700EA9357 /* cmc1kb.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = cmc1kb.usdz; sourceTree = "<group>"; };
+		BF97BFAA2C47B4E800EA9357 /* cmc1zc.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = cmc1zc.usdz; sourceTree = "<group>"; };
+		BF97BFAC2C47B4EB00EA9357 /* cmc1yp.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = cmc1yp.usdz; sourceTree = "<group>"; };
+		BF97BFAE2C47B4ED00EA9357 /* widebeltsander.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = widebeltsander.usdz; sourceTree = "<group>"; };
+		BF97BFAF2C47B4EE00EA9357 /* bandsaw2zc.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw2zc.usdz; sourceTree = "<group>"; };
+		BF97BFB02C47B4F000EA9357 /* cmc1ht.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = cmc1ht.usdz; sourceTree = "<group>"; };
+		BF97BFB12C47B4F100EA9357 /* bandsaw2qt.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = bandsaw2qt.usdz; sourceTree = "<group>"; };
+		BF97BFB22C47B4F200EA9357 /* cmc1qt.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = cmc1qt.usdz; sourceTree = "<group>"; };
+		BF97BFCA2C47B53900EA9357 /* ymqgh.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = ymqgh.usdz; sourceTree = "<group>"; };
+		BF97BFCB2C47B53A00EA9357 /* dkhkb.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dkhkb.usdz; sourceTree = "<group>"; };
+		BF97BFCC2C47B53B00EA9357 /* dkhht.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dkhht.usdz; sourceTree = "<group>"; };
+		BF97BFCE2C47B53E00EA9357 /* dkhqt.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dkhqt.usdz; sourceTree = "<group>"; };
+		BF97BFD02C47B54000EA9357 /* 打磨木块的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨木块的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD12C47B54100EA9357 /* 切割木材的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "切割木材的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD32C47B54300EA9357 /* 打磨椅子圆板的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子圆板的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD42C47B54400EA9357 /* 打磨椅子支撑的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子支撑的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD52C47B54500EA9357 /* dkhyp.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = dkhyp.usdz; sourceTree = "<group>"; };
+		BF97BFD62C47B54600EA9357 /* 打磨椅子后腿的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子后腿的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD72C47B54700EA9357 /* 打磨椅子靠背的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子靠背的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFD82C47B54800EA9357 /* 打磨椅子前腿的模型.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子前腿的模型.usdz"; sourceTree = "<group>"; };
+		BF97BFF02C47BBCF00EA9357 /* kuandai.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = kuandai.mp4; sourceTree = "<group>"; };
+		BF97BFF42C47BC1100EA9357 /* xichuang.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = xichuang.mp4; sourceTree = "<group>"; };
+		BF97BFF62C47BC3600EA9357 /* taiju.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = taiju.mp4; sourceTree = "<group>"; };
+		BF97BFFA2C47C1CB00EA9357 /* yzhc.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = yzhc.usdz; sourceTree = "<group>"; };
+		BFA196622CD07D5400636E36 /* finalObj.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = finalObj.usdz; sourceTree = "<group>"; };
+		BFB47FC02C6B4122002AFF4C /* InteractiveViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveViewModel.swift; sourceTree = "<group>"; };
+		BFB47FC22C6B43DF002AFF4C /* InteractiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveView.swift; sourceTree = "<group>"; };
+		BFB47FC42C6B48AC002AFF4C /* Interactive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Interactive.swift; sourceTree = "<group>"; };
+		BFB525392CC7CB4A007855A0 /* drag1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = drag1.usdz; sourceTree = "<group>"; };
+		BFB9AE542C4555E400E8ED42 /* pushaBase.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = pushaBase.usdz; sourceTree = "<group>"; };
+		BFB9AE562C455CC400E8ED42 /* taijuBase1.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = taijuBase1.usdz; sourceTree = "<group>"; };
+		BFCB811E2C4563CA00AC8E5A /* taijuBase3.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = taijuBase3.usdz; sourceTree = "<group>"; };
+		BFCB81202C45643100AC8E5A /* taijuBase2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = taijuBase2.usdz; sourceTree = "<group>"; };
+		BFCB81222C456BC300AC8E5A /* kuandaiBase.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = kuandaiBase.usdz; sourceTree = "<group>"; };
+		BFCB81242C45711700AC8E5A /* xichuangBase.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = xichuangBase.usdz; sourceTree = "<group>"; };
+		BFCB81262C4780B300AC8E5A /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		BFCE6FFA2C29523C00FFFB71 /* VisionOSTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VisionOSTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BFCE6FFE2C29523C00FFFB71 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		BFCE70012C29523C00FFFB71 /* VisionOSTestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionOSTestApp.swift; sourceTree = "<group>"; };
+		BFCE70032C29523C00FFFB71 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BFCE70052C29523D00FFFB71 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BFCE70082C29523D00FFFB71 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BFCE700A2C29523D00FFFB71 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BFD254CB2CC8DA0F005DE61E /* drag3.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = drag3.usdz; sourceTree = "<group>"; };
+		BFD389282C68B0C3003F9638 /* DragAndColliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DragAndColliderView.swift; sourceTree = "<group>"; };
+		BFD6FF942C42E02D002741A3 /* factory.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = factory.usdz; sourceTree = "<group>"; };
+		BFDCA0412C312AF5003C48D1 /* chair.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = chair.usdz; sourceTree = "<group>"; };
+		BFDCA0432C312D76003C48D1 /* ChairView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChairView.swift; sourceTree = "<group>"; };
+		BFE258652C4F79A20052CE09 /* RightArrowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RightArrowView.swift; sourceTree = "<group>"; };
+		BFE258672C4F88BB0052CE09 /* DirectionArrowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectionArrowView.swift; sourceTree = "<group>"; };
+		BFE2586A2C4F98620052CE09 /* 打磨椅子前腿.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子前腿.usdz"; sourceTree = "<group>"; };
+		BFE2586B2C4F98640052CE09 /* 打磨椅子支撑.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子支撑.usdz"; sourceTree = "<group>"; };
+		BFE2586C2C4F98650052CE09 /* 打磨椅子靠背.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子靠背.usdz"; sourceTree = "<group>"; };
+		BFE2586D2C4F98660052CE09 /* 打磨椅子圆板.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子圆板.usdz"; sourceTree = "<group>"; };
+		BFE2586E2C4F98670052CE09 /* 打磨椅子后腿.usdz */ = {isa = PBXFileReference; lastKnownFileType = file.usdz; path = "打磨椅子后腿.usdz"; sourceTree = "<group>"; };
+		BFE258742C4FA8150052CE09 /* FirstView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstView.swift; sourceTree = "<group>"; };
+		BFE95EE72C86B0F9007CD241 /* ErrorMusic.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = ErrorMusic.mp3; sourceTree = "<group>"; };
+		BFE95EE92C86B10E007CD241 /* CorrectMusic.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = CorrectMusic.mp3; sourceTree = "<group>"; };
+		BFE95EEE2C86C6C4007CD241 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		BFE9686A2C440742003CEA73 /* IntroduceImmersiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroduceImmersiveView.swift; sourceTree = "<group>"; };
+		BFE968742C441CC5003CEA73 /* Introduce.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Introduce.swift; sourceTree = "<group>"; };
+		BFE968762C441D52003CEA73 /* IntroduceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroduceViewModel.swift; sourceTree = "<group>"; };
+		BFEE5D1C2C43D1A600A9EE75 /* DisplayModelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayModelView.swift; sourceTree = "<group>"; };
+		BFEFF1502CB7ACEA00D1148A /* SkyBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyBox.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BFCE6FF72C29523C00FFFB71 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BFCE70002C29523C00FFFB71 /* RealityKitContent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BF0B763E2C2D1D3700E1F3FE /* Prefab */ = {
+			isa = PBXGroup;
+			children = (
+				BF23A4E52CBCF3FF00B8F114 /* UI */,
+				BFD3892A2C6902E1003F9638 /* Interactive */,
+				BF6259EE2C49F95B00D404B7 /* Mistake */,
+				BF97BF9F2C47B4AF00EA9357 /* Step */,
+				BF96B33C2C44DF88002558F7 /* Display */,
+				BFE9686C2C440796003CEA73 /* Introduce */,
+				BFD6FF942C42E02D002741A3 /* factory.usdz */,
+			);
+			path = Prefab;
+			sourceTree = "<group>";
+		};
+		BF23A4E52CBCF3FF00B8F114 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				BF7B712A2CBF5F11009E88E4 /* previousBtnMain.usdz */,
+				BF7B712C2CBF5FBA009E88E4 /* nextBtnMain.usdz */,
+				BF7B712E2CBF68D0009E88E4 /* resetBtnMain.usdz */,
+				BF67F34D2CBE8F190012B0EB /* btnBg.usdz */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		BF2D0B7D2C428874005FEB62 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BFE258742C4FA8150052CE09 /* FirstView.swift */,
+				BF920D5E2C2A67FE0049861A /* HomeView.swift */,
+				BFE258622C4F78E10052CE09 /* Introduce */,
+				BFE258612C4F78CD0052CE09 /* Step */,
+				BFE258632C4F78F30052CE09 /* Cooperate */,
+				BFB47FBD2C6B40C4002AFF4C /* Interactive */,
+				BFE258642C4F79650052CE09 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BF2D0B7E2C428892005FEB62 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				BF2D0B792C428665005FEB62 /* Step.swift */,
+				BF56B9F82C4C98C8007D09E2 /* Entry.swift */,
+				BFE968742C441CC5003CEA73 /* Introduce.swift */,
+				BF06E1A32C492F5100864D70 /* Cooperate.swift */,
+				BFB47FC42C6B48AC002AFF4C /* Interactive.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		BF2D0B7F2C4288BC005FEB62 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BF920D602C2AD5430049861A /* data.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BF2D0B802C42BB1A005FEB62 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				BF2D0B812C42BB43005FEB62 /* StepViewModel.swift */,
+				BFE968762C441D52003CEA73 /* IntroduceViewModel.swift */,
+				BF06E1A92C493DF300864D70 /* CooperateViewModel.swift */,
+				BFB47FC02C6B4122002AFF4C /* InteractiveViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		BF6259EE2C49F95B00D404B7 /* Mistake */ = {
+			isa = PBXGroup;
+			children = (
+				BF6259F12C49F96E00D404B7 /* 3 */,
+				BF6259F02C49F96900D404B7 /* 2 */,
+				BF6259EF2C49F96400D404B7 /* 1 */,
+			);
+			path = Mistake;
+			sourceTree = "<group>";
+		};
+		BF6259EF2C49F96400D404B7 /* 1 */ = {
+			isa = PBXGroup;
+			children = (
+				BF6259FA2C49F9E000D404B7 /* yicuo1.usdz */,
+				BF6259F52C49F99F00D404B7 /* yicuo1guide.usdz */,
+				BF56B9F02C4B94F5007D09E2 /* yicuo1saw.usdz */,
+				BF56B9F42C4B9B23007D09E2 /* yicuo1wheel.usdz */,
+				BF6259F42C49F99D00D404B7 /* yicuo1protection.usdz */,
+			);
+			path = 1;
+			sourceTree = "<group>";
+		};
+		BF6259F02C49F96900D404B7 /* 2 */ = {
+			isa = PBXGroup;
+			children = (
+				BF6259FE2C49FC1800D404B7 /* yicuo2.usdz */,
+				BF6259FD2C49FC1700D404B7 /* yicuo2jiaota.usdz */,
+				BF6259FC2C49FC1600D404B7 /* yicuo2mukuai.usdz */,
+				BF6259FF2C49FC1900D404B7 /* yicuo2protect.usdz */,
+				BF625A002C49FC1B00D404B7 /* yicuo2wheel.usdz */,
+			);
+			path = 2;
+			sourceTree = "<group>";
+		};
+		BF6259F12C49F96E00D404B7 /* 3 */ = {
+			isa = PBXGroup;
+			children = (
+				BF625A092C4A6FFC00D404B7 /* yicuo3.usdz */,
+				BF56B9F62C4B9BBC007D09E2 /* yicuo3y.usdz */,
+				BF625A0B2C4A6FFF00D404B7 /* yicuo3mukuai.usdz */,
+				BF625A082C4A6FFA00D404B7 /* yicuo3x.usdz */,
+				BF625A0C2C4A700000D404B7 /* yicuo3z.usdz */,
+			);
+			path = 3;
+			sourceTree = "<group>";
+		};
+		BF96B33C2C44DF88002558F7 /* Display */ = {
+			isa = PBXGroup;
+			children = (
+				BFDCA0412C312AF5003C48D1 /* chair.usdz */,
+				BF97BFD02C47B54000EA9357 /* 打磨木块的模型.usdz */,
+				BF97BFD62C47B54600EA9357 /* 打磨椅子后腿的模型.usdz */,
+				BF97BFD72C47B54700EA9357 /* 打磨椅子靠背的模型.usdz */,
+				BF97BFD82C47B54800EA9357 /* 打磨椅子前腿的模型.usdz */,
+				BF97BFD32C47B54300EA9357 /* 打磨椅子圆板的模型.usdz */,
+				BF97BFD42C47B54400EA9357 /* 打磨椅子支撑的模型.usdz */,
+				BF97BFD12C47B54100EA9357 /* 切割木材的模型.usdz */,
+				BF97BFCC2C47B53B00EA9357 /* dkhht.usdz */,
+				BF97BFCB2C47B53A00EA9357 /* dkhkb.usdz */,
+				BF97BFCE2C47B53E00EA9357 /* dkhqt.usdz */,
+				BF97BFD52C47B54500EA9357 /* dkhyp.usdz */,
+				BF23DD5E2CBEA17D00C792A2 /* dkhzc.usdz */,
+				BF67F3532CBE95020012B0EB /* mbdmh.usdz */,
+				BF67F3552CBE95600012B0EB /* qghht.usdz */,
+				BF67F3572CBE95B20012B0EB /* qghkb.usdz */,
+				BF67F3592CBE95FF0012B0EB /* qghqt.usdz */,
+				BF23DD5C2CBE96CA00C792A2 /* qghyp.usdz */,
+				BF23DD602CBEA1A000C792A2 /* qghzc.usdz */,
+				BF97BFCA2C47B53900EA9357 /* ymqgh.usdz */,
+			);
+			path = Display;
+			sourceTree = "<group>";
+		};
+		BF97BF9F2C47B4AF00EA9357 /* Step */ = {
+			isa = PBXGroup;
+			children = (
+				BFE2586E2C4F98670052CE09 /* 打磨椅子后腿.usdz */,
+				BFE2586C2C4F98650052CE09 /* 打磨椅子靠背.usdz */,
+				BFE2586A2C4F98620052CE09 /* 打磨椅子前腿.usdz */,
+				BFE2586D2C4F98660052CE09 /* 打磨椅子圆板.usdz */,
+				BFE2586B2C4F98640052CE09 /* 打磨椅子支撑.usdz */,
+				BF97BFA12C47B4DF00EA9357 /* 打磨立方体木块.usdz */,
+				BF97BFA02C47B4DE00EA9357 /* 切割立方体木材.usdz */,
+				BF97BFA82C47B4E600EA9357 /* bandsaw1.usdz */,
+				BF97BFA52C47B4E300EA9357 /* bandsaw2ht.usdz */,
+				BF97BFA42C47B4E200EA9357 /* bandsaw2kb.usdz */,
+				BF97BFB12C47B4F100EA9357 /* bandsaw2qt.usdz */,
+				BF97BFA72C47B4E500EA9357 /* bandsaw2yp.usdz */,
+				BF97BFAF2C47B4EE00EA9357 /* bandsaw2zc.usdz */,
+				BF97BFB02C47B4F000EA9357 /* cmc1ht.usdz */,
+				BF97BFA92C47B4E700EA9357 /* cmc1kb.usdz */,
+				BF97BFB22C47B4F200EA9357 /* cmc1qt.usdz */,
+				BF97BFAC2C47B4EB00EA9357 /* cmc1yp.usdz */,
+				BF97BFAA2C47B4E800EA9357 /* cmc1zc.usdz */,
+				BF97BFAE2C47B4ED00EA9357 /* widebeltsander.usdz */,
+				BF97BFFA2C47C1CB00EA9357 /* yzhc.usdz */,
+			);
+			path = Step;
+			sourceTree = "<group>";
+		};
+		BFB47FBD2C6B40C4002AFF4C /* Interactive */ = {
+			isa = PBXGroup;
+			children = (
+				BFD389282C68B0C3003F9638 /* DragAndColliderView.swift */,
+				BFB47FC22C6B43DF002AFF4C /* InteractiveView.swift */,
+				BF271AD12CB65F9400FD6B1C /* LeadingWindowView.swift */,
+				BF271AD32CB65FAF00FD6B1C /* TrailingWindowView.swift */,
+				BF271AD52CB65FC200FD6B1C /* BottomWindowView.swift */,
+				BF271AD72CB65FD600FD6B1C /* ErrorMessageView.swift */,
+				BF271AD92CB65FE900FD6B1C /* ButtonView.swift */,
+				BF271ADB2CB65FFC00FD6B1C /* OperationMessageView.swift */,
+				BF271ADD2CB6601100FD6B1C /* ImageRemindView.swift */,
+			);
+			path = Interactive;
+			sourceTree = "<group>";
+		};
+		BFCB81282C47826E00AC8E5A /* Videos */ = {
+			isa = PBXGroup;
+			children = (
+				BF47B1862CBE1E5900139B58 /* pusha.mp4 */,
+				BF47B1842CBE1E4400139B58 /* daiju.mp4 */,
+				BF97BFF02C47BBCF00EA9357 /* kuandai.mp4 */,
+				BF97BFF42C47BC1100EA9357 /* xichuang.mp4 */,
+				BF97BFF62C47BC3600EA9357 /* taiju.mp4 */,
+			);
+			path = Videos;
+			sourceTree = "<group>";
+		};
+		BFCE6FF12C29523C00FFFB71 = {
+			isa = PBXGroup;
+			children = (
+				BFCE6FFC2C29523C00FFFB71 /* VisionOSTest */,
+				BFCE6FFD2C29523C00FFFB71 /* Packages */,
+				BFCE6FFB2C29523C00FFFB71 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BFCE6FFB2C29523C00FFFB71 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BFCE6FFA2C29523C00FFFB71 /* VisionOSTest.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BFCE6FFC2C29523C00FFFB71 /* VisionOSTest */ = {
+			isa = PBXGroup;
+			children = (
+				BFCE70012C29523C00FFFB71 /* VisionOSTestApp.swift */,
+				BF2D0B7D2C428874005FEB62 /* Views */,
+				BF2D0B802C42BB1A005FEB62 /* ViewModel */,
+				BFE95EEB2C86C5A7007CD241 /* Manager */,
+				BFE95EE62C86B0CA007CD241 /* Sounds */,
+				BFCB81282C47826E00AC8E5A /* Videos */,
+				BF2D0B7F2C4288BC005FEB62 /* Data */,
+				BF2D0B7E2C428892005FEB62 /* Model */,
+				BFEFF14F2CB7ACD100D1148A /* Helper */,
+				BF0B763E2C2D1D3700E1F3FE /* Prefab */,
+				BFCE70052C29523D00FFFB71 /* Assets.xcassets */,
+				BFCE70032C29523C00FFFB71 /* ContentView.swift */,
+				BFDCA0432C312D76003C48D1 /* ChairView.swift */,
+				BFCE700A2C29523D00FFFB71 /* Info.plist */,
+				BFCE70072C29523D00FFFB71 /* Preview Content */,
+			);
+			path = VisionOSTest;
+			sourceTree = "<group>";
+		};
+		BFCE6FFD2C29523C00FFFB71 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BFCE6FFE2C29523C00FFFB71 /* RealityKitContent */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		BFCE70072C29523D00FFFB71 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				BFCE70082C29523D00FFFB71 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BFD3892A2C6902E1003F9638 /* Interactive */ = {
+			isa = PBXGroup;
+			children = (
+				BFA196622CD07D5400636E36 /* finalObj.usdz */,
+				BFB525392CC7CB4A007855A0 /* drag1.usdz */,
+				BF2C7A142CE1ABBA0003A076 /* drag2.usdz */,
+				BFD254CB2CC8DA0F005DE61E /* drag3.usdz */,
+			);
+			path = Interactive;
+			sourceTree = "<group>";
+		};
+		BFE258612C4F78CD0052CE09 /* Step */ = {
+			isa = PBXGroup;
+			children = (
+				BF0B76402C2D1D7400E1F3FE /* StepImmersiveView.swift */,
+				BF2D0B7B2C42886F005FEB62 /* StepView.swift */,
+				BFEE5D1C2C43D1A600A9EE75 /* DisplayModelView.swift */,
+				BFCB81262C4780B300AC8E5A /* PlayerView.swift */,
+			);
+			path = Step;
+			sourceTree = "<group>";
+		};
+		BFE258622C4F78E10052CE09 /* Introduce */ = {
+			isa = PBXGroup;
+			children = (
+				BF56B9FC2C4C994A007D09E2 /* IntroduceView.swift */,
+				BFE9686A2C440742003CEA73 /* IntroduceImmersiveView.swift */,
+				BF56B9FA2C4C9900007D09E2 /* EntryDetailView.swift */,
+				BF5FAB622C87353D00B9820B /* BriefIntroductionView.swift */,
+			);
+			path = Introduce;
+			sourceTree = "<group>";
+		};
+		BFE258632C4F78F30052CE09 /* Cooperate */ = {
+			isa = PBXGroup;
+			children = (
+				BF920D662C2AE1010049861A /* CooperateView.swift */,
+				BF625A062C4A4FA300D404B7 /* CoooperateStepView.swift */,
+				BF06E1A52C4934BB00864D70 /* CooperateChoiceView.swift */,
+				BF06E1A72C493A2400864D70 /* CooperateImmersiveView.swift */,
+			);
+			path = Cooperate;
+			sourceTree = "<group>";
+		};
+		BFE258642C4F79650052CE09 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BFE258652C4F79A20052CE09 /* RightArrowView.swift */,
+				BFE258672C4F88BB0052CE09 /* DirectionArrowView.swift */,
+				BF3623952C91D96400879CCE /* convertStringToNumber.swift */,
+				BF7B71302CBF6F83009E88E4 /* btnBackgroundView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BFE95EE32C85946C007CD241 /* Description */ = {
+			isa = PBXGroup;
+			children = (
+				BF509A0F2C92A81000FF8AED /* DescriptionDaiju.usdz */,
+				BF509A112C92B65700FF8AED /* DescriptionPusha.usdz */,
+				BF509A132C92B95800FF8AED /* DescriptionTaiju.usdz */,
+				BF509A152C92BAF600FF8AED /* DescriptionKuandai.usdz */,
+				BF509A172C92BBBE00FF8AED /* DescriptionXichuang.usdz */,
+			);
+			path = Description;
+			sourceTree = "<group>";
+		};
+		BFE95EE62C86B0CA007CD241 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				BFE95EE72C86B0F9007CD241 /* ErrorMusic.mp3 */,
+				BFE95EE92C86B10E007CD241 /* CorrectMusic.mp3 */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		BFE95EEB2C86C5A7007CD241 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				BFE95EEE2C86C6C4007CD241 /* SoundManager.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		BFE9686C2C440796003CEA73 /* Introduce */ = {
+			isa = PBXGroup;
+			children = (
+				BFE95EE32C85946C007CD241 /* Description */,
+				BF56B9FE2C4C9A11007D09E2 /* daiju.usdz */,
+				BF56BA022C4C9A1B007D09E2 /* kuandai.usdz */,
+				BF56B9FF2C4C9A13007D09E2 /* pusha.usdz */,
+				BF56BA002C4C9A16007D09E2 /* taiju.usdz */,
+				BF56BA012C4C9A18007D09E2 /* xichuang.usdz */,
+				BF5215402C45124200F56D9E /* daijuBase1.usdz */,
+				BF5215422C4512B100F56D9E /* daijuBase2.usdz */,
+				BF52153E2C45111D00F56D9E /* daijuBase3.usdz */,
+				BFB9AE542C4555E400E8ED42 /* pushaBase.usdz */,
+				BFB9AE562C455CC400E8ED42 /* taijuBase1.usdz */,
+				BFCB81202C45643100AC8E5A /* taijuBase2.usdz */,
+				BFCB811E2C4563CA00AC8E5A /* taijuBase3.usdz */,
+				BFCB81222C456BC300AC8E5A /* kuandaiBase.usdz */,
+				BFCB81242C45711700AC8E5A /* xichuangBase.usdz */,
+			);
+			path = Introduce;
+			sourceTree = "<group>";
+		};
+		BFEFF14F2CB7ACD100D1148A /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				BF2224372CC0B06E0063F304 /* BackdropView.swift */,
+				BFEFF1502CB7ACEA00D1148A /* SkyBox.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BFCE6FF92C29523C00FFFB71 /* VisionOSTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFCE700D2C29523D00FFFB71 /* Build configuration list for PBXNativeTarget "VisionOSTest" */;
+			buildPhases = (
+				BFCE6FF62C29523C00FFFB71 /* Sources */,
+				BFCE6FF72C29523C00FFFB71 /* Frameworks */,
+				BFCE6FF82C29523C00FFFB71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VisionOSTest;
+			packageProductDependencies = (
+				BFCE6FFF2C29523C00FFFB71 /* RealityKitContent */,
+			);
+			productName = VisionOSTest;
+			productReference = BFCE6FFA2C29523C00FFFB71 /* VisionOSTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFCE6FF22C29523C00FFFB71 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					BFCE6FF92C29523C00FFFB71 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = BFCE6FF52C29523C00FFFB71 /* Build configuration list for PBXProject "VisionOSTest" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BFCE6FF12C29523C00FFFB71;
+			packageReferences = (
+			);
+			productRefGroup = BFCE6FFB2C29523C00FFFB71 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BFCE6FF92C29523C00FFFB71 /* VisionOSTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BFCE6FF82C29523C00FFFB71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF67F3542CBE95020012B0EB /* mbdmh.usdz in Resources */,
+				BF509A162C92BAF600FF8AED /* DescriptionKuandai.usdz in Resources */,
+				BF5215412C45124200F56D9E /* daijuBase1.usdz in Resources */,
+				BF509A102C92A81000FF8AED /* DescriptionDaiju.usdz in Resources */,
+				BF6259FB2C49F9E000D404B7 /* yicuo1.usdz in Resources */,
+				BF47B1852CBE1E4400139B58 /* daiju.mp4 in Resources */,
+				BF2C7A152CE1ABBA0003A076 /* drag2.usdz in Resources */,
+				BFCB81232C456BC300AC8E5A /* kuandaiBase.usdz in Resources */,
+				BF97BFC52C47B4F200EA9357 /* cmc1qt.usdz in Resources */,
+				BF56BA032C4C9A1B007D09E2 /* daiju.usdz in Resources */,
+				BF97BFE42C47B54800EA9357 /* 切割木材的模型.usdz in Resources */,
+				BFCB811F2C4563CA00AC8E5A /* taijuBase3.usdz in Resources */,
+				BF625A102C4A700000D404B7 /* yicuo3mukuai.usdz in Resources */,
+				BF625A042C49FC1B00D404B7 /* yicuo2protect.usdz in Resources */,
+				BF97BFBD2C47B4F200EA9357 /* cmc1zc.usdz in Resources */,
+				BF97BFFB2C47C1CB00EA9357 /* yzhc.usdz in Resources */,
+				BFCB81212C45643100AC8E5A /* taijuBase2.usdz in Resources */,
+				BF5215432C4512B100F56D9E /* daijuBase2.usdz in Resources */,
+				BF6259F92C49F99F00D404B7 /* yicuo1guide.usdz in Resources */,
+				BF97BFDD2C47B54800EA9357 /* ymqgh.usdz in Resources */,
+				BF509A142C92B95800FF8AED /* DescriptionTaiju.usdz in Resources */,
+				BF97BFF52C47BC1100EA9357 /* xichuang.mp4 in Resources */,
+				BF625A0E2C4A700000D404B7 /* yicuo3.usdz in Resources */,
+				BF56BA062C4C9A1B007D09E2 /* xichuang.usdz in Resources */,
+				BF97BFBA2C47B4F200EA9357 /* bandsaw2yp.usdz in Resources */,
+				BFCB81252C45711700AC8E5A /* xichuangBase.usdz in Resources */,
+				BFDCA0422C312AF5003C48D1 /* chair.usdz in Resources */,
+				BF56B9F12C4B94F5007D09E2 /* yicuo1saw.usdz in Resources */,
+				BFCE70092C29523D00FFFB71 /* Preview Assets.xcassets in Resources */,
+				BFE95EEA2C86B10E007CD241 /* CorrectMusic.mp3 in Resources */,
+				BF23DD5F2CBEA17D00C792A2 /* dkhzc.usdz in Resources */,
+				BF7B712F2CBF68D0009E88E4 /* resetBtnMain.usdz in Resources */,
+				BF625A022C49FC1B00D404B7 /* yicuo2jiaota.usdz in Resources */,
+				BF67F3562CBE95600012B0EB /* qghht.usdz in Resources */,
+				BF56B9F52C4B9B23007D09E2 /* yicuo1wheel.usdz in Resources */,
+				BF97BFE12C47B54800EA9357 /* dkhqt.usdz in Resources */,
+				BF97BFBF2C47B4F200EA9357 /* cmc1yp.usdz in Resources */,
+				BF97BFBC2C47B4F200EA9357 /* cmc1kb.usdz in Resources */,
+				BF97BFB32C47B4F200EA9357 /* 切割立方体木材.usdz in Resources */,
+				BF625A032C49FC1B00D404B7 /* yicuo2.usdz in Resources */,
+				BF67F34E2CBE8F190012B0EB /* btnBg.usdz in Resources */,
+				BF56B9F72C4B9BBC007D09E2 /* yicuo3y.usdz in Resources */,
+				BF6259F82C49F99F00D404B7 /* yicuo1protection.usdz in Resources */,
+				BF97BFE82C47B54800EA9357 /* dkhyp.usdz in Resources */,
+				BF97BFB82C47B4F200EA9357 /* bandsaw2ht.usdz in Resources */,
+				BF97BFC12C47B4F200EA9357 /* widebeltsander.usdz in Resources */,
+				BF56BA072C4C9A1B007D09E2 /* kuandai.usdz in Resources */,
+				BFD254CC2CC8DA0F005DE61E /* drag3.usdz in Resources */,
+				BF97BFDF2C47B54800EA9357 /* dkhht.usdz in Resources */,
+				BF509A182C92BBBF00FF8AED /* DescriptionXichuang.usdz in Resources */,
+				BF625A112C4A700000D404B7 /* yicuo3z.usdz in Resources */,
+				BF56BA052C4C9A1B007D09E2 /* taiju.usdz in Resources */,
+				BF97BFE62C47B54800EA9357 /* 打磨椅子圆板的模型.usdz in Resources */,
+				BF97BFEB2C47B54800EA9357 /* 打磨椅子前腿的模型.usdz in Resources */,
+				BFA196632CD07D5400636E36 /* finalObj.usdz in Resources */,
+				BF97BFB42C47B4F200EA9357 /* 打磨立方体木块.usdz in Resources */,
+				BF97BFE72C47B54800EA9357 /* 打磨椅子支撑的模型.usdz in Resources */,
+				BF47B1872CBE1E5900139B58 /* pusha.mp4 in Resources */,
+				BF97BFB72C47B4F200EA9357 /* bandsaw2kb.usdz in Resources */,
+				BFB5253A2CC7CB4A007855A0 /* drag1.usdz in Resources */,
+				BF23DD612CBEA1A000C792A2 /* qghzc.usdz in Resources */,
+				BF97BFBB2C47B4F200EA9357 /* bandsaw1.usdz in Resources */,
+				BF97BFE32C47B54800EA9357 /* 打磨木块的模型.usdz in Resources */,
+				BF97BFC42C47B4F200EA9357 /* bandsaw2qt.usdz in Resources */,
+				BF7B712B2CBF5F11009E88E4 /* previousBtnMain.usdz in Resources */,
+				BF625A052C49FC1B00D404B7 /* yicuo2wheel.usdz in Resources */,
+				BF52153F2C45111D00F56D9E /* daijuBase3.usdz in Resources */,
+				BF97BFEA2C47B54800EA9357 /* 打磨椅子靠背的模型.usdz in Resources */,
+				BFE2586F2C4F98EE0052CE09 /* 打磨椅子靠背.usdz in Resources */,
+				BFE258702C4F98EE0052CE09 /* 打磨椅子前腿.usdz in Resources */,
+				BF23DD5D2CBE96CA00C792A2 /* qghyp.usdz in Resources */,
+				BFE258712C4F98EE0052CE09 /* 打磨椅子后腿.usdz in Resources */,
+				BFE258722C4F98EE0052CE09 /* 打磨椅子支撑.usdz in Resources */,
+				BFE258732C4F98EE0052CE09 /* 打磨椅子圆板.usdz in Resources */,
+				BF625A0D2C4A700000D404B7 /* yicuo3x.usdz in Resources */,
+				BF7B712D2CBF5FBA009E88E4 /* nextBtnMain.usdz in Resources */,
+				BFCE70062C29523D00FFFB71 /* Assets.xcassets in Resources */,
+				BFB9AE572C455CC400E8ED42 /* taijuBase1.usdz in Resources */,
+				BF67F3582CBE95B20012B0EB /* qghkb.usdz in Resources */,
+				BF67F35A2CBE95FF0012B0EB /* qghqt.usdz in Resources */,
+				BFB9AE552C4555E400E8ED42 /* pushaBase.usdz in Resources */,
+				BF97BFDE2C47B54800EA9357 /* dkhkb.usdz in Resources */,
+				BF97BFC22C47B4F200EA9357 /* bandsaw2zc.usdz in Resources */,
+				BF56BA042C4C9A1B007D09E2 /* pusha.usdz in Resources */,
+				BF97BFF12C47BBCF00EA9357 /* kuandai.mp4 in Resources */,
+				BF509A122C92B65700FF8AED /* DescriptionPusha.usdz in Resources */,
+				BFE95EE82C86B0F9007CD241 /* ErrorMusic.mp3 in Resources */,
+				BFD6FF952C42E02D002741A3 /* factory.usdz in Resources */,
+				BF97BFF72C47BC3600EA9357 /* taiju.mp4 in Resources */,
+				BF97BFC32C47B4F200EA9357 /* cmc1ht.usdz in Resources */,
+				BF625A012C49FC1B00D404B7 /* yicuo2mukuai.usdz in Resources */,
+				BF97BFE92C47B54800EA9357 /* 打磨椅子后腿的模型.usdz in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BFCE6FF62C29523C00FFFB71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF920D5F2C2A67FE0049861A /* HomeView.swift in Sources */,
+				BF920D672C2AE1010049861A /* CooperateView.swift in Sources */,
+				BFCB81272C4780B300AC8E5A /* PlayerView.swift in Sources */,
+				BFB47FC32C6B43DF002AFF4C /* InteractiveView.swift in Sources */,
+				BF06E1A82C493A2400864D70 /* CooperateImmersiveView.swift in Sources */,
+				BF06E1AA2C493DF300864D70 /* CooperateViewModel.swift in Sources */,
+				BF56B9F92C4C98C8007D09E2 /* Entry.swift in Sources */,
+				BFEFF1512CB7ACEA00D1148A /* SkyBox.swift in Sources */,
+				BFD389292C68B0C3003F9638 /* DragAndColliderView.swift in Sources */,
+				BF2D0B7A2C428665005FEB62 /* Step.swift in Sources */,
+				BFE258752C4FA8160052CE09 /* FirstView.swift in Sources */,
+				BF06E1A42C492F5100864D70 /* Cooperate.swift in Sources */,
+				BFE258662C4F79A20052CE09 /* RightArrowView.swift in Sources */,
+				BF625A072C4A4FA300D404B7 /* CoooperateStepView.swift in Sources */,
+				BF271ADC2CB65FFC00FD6B1C /* OperationMessageView.swift in Sources */,
+				BFCE70042C29523C00FFFB71 /* ContentView.swift in Sources */,
+				BFEE5D1D2C43D1A600A9EE75 /* DisplayModelView.swift in Sources */,
+				BF2D0B822C42BB43005FEB62 /* StepViewModel.swift in Sources */,
+				BF271ADA2CB65FE900FD6B1C /* ButtonView.swift in Sources */,
+				BFE9686B2C440742003CEA73 /* IntroduceImmersiveView.swift in Sources */,
+				BF06E1A62C4934BB00864D70 /* CooperateChoiceView.swift in Sources */,
+				BF0B76412C2D1D7400E1F3FE /* StepImmersiveView.swift in Sources */,
+				BF271ADE2CB6601100FD6B1C /* ImageRemindView.swift in Sources */,
+				BF271AD22CB65F9400FD6B1C /* LeadingWindowView.swift in Sources */,
+				BF271AD82CB65FD600FD6B1C /* ErrorMessageView.swift in Sources */,
+				BF271AD42CB65FAF00FD6B1C /* TrailingWindowView.swift in Sources */,
+				BFE95EEF2C86C6C4007CD241 /* SoundManager.swift in Sources */,
+				BF56B9FD2C4C994A007D09E2 /* IntroduceView.swift in Sources */,
+				BF3623962C91D96400879CCE /* convertStringToNumber.swift in Sources */,
+				BF56B9FB2C4C9900007D09E2 /* EntryDetailView.swift in Sources */,
+				BFE968772C441D52003CEA73 /* IntroduceViewModel.swift in Sources */,
+				BFDCA0442C312D76003C48D1 /* ChairView.swift in Sources */,
+				BF2224382CC0B06E0063F304 /* BackdropView.swift in Sources */,
+				BFCE70022C29523C00FFFB71 /* VisionOSTestApp.swift in Sources */,
+				BFB47FC52C6B48AC002AFF4C /* Interactive.swift in Sources */,
+				BF7B71312CBF6F83009E88E4 /* btnBackgroundView.swift in Sources */,
+				BF2D0B7C2C42886F005FEB62 /* StepView.swift in Sources */,
+				BF5FAB632C87353D00B9820B /* BriefIntroductionView.swift in Sources */,
+				BFE258682C4F88BB0052CE09 /* DirectionArrowView.swift in Sources */,
+				BFB47FC12C6B4122002AFF4C /* InteractiveViewModel.swift in Sources */,
+				BF271AD62CB65FC200FD6B1C /* BottomWindowView.swift in Sources */,
+				BFE968752C441CC5003CEA73 /* Introduce.swift in Sources */,
+				BF920D612C2AD5430049861A /* data.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BFCE700B2C29523D00FFFB71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				XROS_DEPLOYMENT_TARGET = 1.2;
+			};
+			name = Debug;
+		};
+		BFCE700C2C29523D00FFFB71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 1.2;
+			};
+			name = Release;
+		};
+		BFCE700E2C29523D00FFFB71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VisionOSTest/Preview Content\"";
+				DEVELOPMENT_TEAM = K7FJYYC74A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "匠梦空间";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.baomi.MyWeChat;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Debug;
+		};
+		BFCE700F2C29523D00FFFB71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"VisionOSTest/Preview Content\"";
+				DEVELOPMENT_TEAM = K7FJYYC74A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "匠梦空间";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.baomi.MyWeChat;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BFCE6FF52C29523C00FFFB71 /* Build configuration list for PBXProject "VisionOSTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFCE700B2C29523D00FFFB71 /* Debug */,
+				BFCE700C2C29523D00FFFB71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BFCE700D2C29523D00FFFB71 /* Build configuration list for PBXNativeTarget "VisionOSTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFCE700E2C29523D00FFFB71 /* Debug */,
+				BFCE700F2C29523D00FFFB71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BFCE6FFF2C29523C00FFFB71 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BFCE6FF22C29523C00FFFB71 /* Project object */;
+}
